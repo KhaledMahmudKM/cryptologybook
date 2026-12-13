@@ -1,0 +1,48 @@
+[
+  {
+    "separator": "Part I \u00b7 Foundations"
+  },
+  "01-what-cryptology-is.md",
+  "02-classical-ciphers.md",
+  "03-modular-arithmetic.md",
+  "04-groups-and-finite-fields.md",
+  {
+    "separator": "Part II \u00b7 Symmetric Cryptography"
+  },
+  "05-one-time-pad-and-stream-ciphers.md",
+  "06-block-ciphers-and-aes.md",
+  "07-modes-of-operation.md",
+  "08-macs-and-authenticated-encryption.md",
+  {
+    "separator": "Part III \u00b7 Public-Key Basics"
+  },
+  "09-diffie-hellman.md",
+  "10-rsa.md",
+  "11-attacks-on-discrete-log-and-factoring.md",
+  {
+    "separator": "Part IV \u00b7 Elliptic Curves"
+  },
+  "12-elliptic-curves-and-point-addition.md",
+  "13-curves-over-finite-fields.md",
+  "14-scalar-multiplication.md",
+  "15-ecdh.md",
+  "16-ecdsa.md",
+  "17-real-world-curves.md",
+  {
+    "separator": "Part V \u00b7 Protocols in Practice"
+  },
+  "18-key-derivation-and-password-hashing.md",
+  "19-certificates-and-pki.md",
+  "20-tls-1-3.md",
+  "21-randomness-and-side-channels.md",
+  {
+    "separator": "Part VI \u00b7 Beyond"
+  },
+  "22-zero-knowledge-proofs.md",
+  "23-post-quantum-cryptography.md",
+  "24-threshold-and-multi-party.md",
+  {
+    "separator": "Appendix"
+  },
+  "a1-appendix-code-test-vectors-exercises.md"
+]

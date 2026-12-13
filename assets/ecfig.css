@@ -1,0 +1,23 @@
+/* ── Elliptic-curve chapters: figures and multi-line calculator output ──
+   Uses the engine's colour tokens, so it follows light/dark and palettes. */
+.ec-calc .hc-out{
+  display:block;
+  white-space:pre-wrap;
+  word-break:break-word;
+  line-height:1.55;
+}
+.ecfig{
+  margin:1.7rem 0;
+  text-align:center;
+}
+.ecfig svg{
+  width:100%;
+  height:auto;
+  max-width:720px;
+  font-family:var(--sans, Inter, system-ui, sans-serif);
+}
+.ecfig figcaption{
+  font-size:0.85rem;
+  color:var(--text-dim);
+  margin-top:0.4rem;
+}
